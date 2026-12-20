@@ -3,3 +3,6 @@ sd/
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# Old configs with real registration IDs - keep local
+v13.etx
